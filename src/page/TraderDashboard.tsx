@@ -3,7 +3,8 @@ import React from 'react'
 
 const URLS = {
     completeTradingDecision: 'http://localhost:8000/complete-trading-decision',
-    dailyReviewSystem: 'http://localhost:8000/daily-review'
+    dailyReviewSystem: 'http://localhost:8000/daily-review',
+    portfolioManager: 'http://localhost:8000/isa-portfolio'
 };
 
 const TraderDashboard = () => {
